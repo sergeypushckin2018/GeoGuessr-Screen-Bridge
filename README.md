@@ -23,6 +23,7 @@ geoguessr-screen-bridge/
 ├── requirements.txt
 └── screen_geo_bridge.py
 
+
 ## Установка зависимостей и запуск
 1. git clone https://github.com/<your-username>/geoguessr-screen-bridge.git
 2. cd geoguessr-screen-bridge
