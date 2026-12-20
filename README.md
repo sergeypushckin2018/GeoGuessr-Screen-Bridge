@@ -13,17 +13,6 @@
 - **Карта из буфера (`F10`)** — извлекает координаты `LAT, LON` из скопированного ответа и обновляет маркер (`tkintermapview`).
 - **Гибкая отправка** — настраиваемая пауза под загрузку превью, отключение авто-`Enter` и режим «Только в буфер».
 
-## Структура проекта
-
-```text
-geoguessr-screen-bridge/
-├── README.md
-├── LICENSE
-├── .gitignore
-├── requirements.txt
-└── screen_geo_bridge.py
-
-
 ## Установка зависимостей и запуск
 1. git clone https://github.com/<your-username>/geoguessr-screen-bridge.git
 2. cd geoguessr-screen-bridge
