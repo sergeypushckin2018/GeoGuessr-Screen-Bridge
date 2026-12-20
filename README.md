@@ -14,10 +14,10 @@
 - **Гибкая отправка** — настраиваемая пауза под загрузку превью, отключение авто-`Enter` и режим «Только в буфер».
 
 ## Установка зависимостей и запуск
-1. git clone https://github.com/<your-username>/geoguessr-screen-bridge.git
+1. git clone https://github.com/sergeypushckin2018/geoguessr-screen-bridge.git
 2. cd geoguessr-screen-bridge
 3. python -m venv .venv && .venv\Scripts\activate
-4. pip install -r requirements.txt
+4. pip install -r requirements.txt (pip install keyboard mss numpy pillow pyautogui pyperclip pywin32 tkintermapview)
 5. python screen_geo_bridge.py
 
 ## Рабочий процесс
